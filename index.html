@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JPM KING SUHAI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+            background-size: 400% 400%;
+            animation: gradientBG 15s ease infinite;
+            color: white;
+            overflow-x: hidden;
+        }
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        .stars {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            background-image: 
+                radial-gradient(2px 2px at 20px 30px, white, transparent),
+                radial-gradient(2px 2px at 60px 70px, white, transparent),
+                radial-gradient(1px 1px at 50px 50px, white, transparent),
+                radial-gradient(1px 1px at 130px 80px, white, transparent),
+                radial-gradient(2px 2px at 90px 10px, white, transparent);
+            background-size: 200px 200px;
+            animation: twinkle 5s ease-in-out infinite;
+            opacity: 0.5;
+        }
+        @keyframes twinkle {
+            0%, 100% { opacity: 0.5; }
+            50% { opacity: 0.8; }
+        }
+        .glow {
+            box-shadow: 0 0 15px #00f2fe, 0 0 30px #4facfe;
+        }
+        .copy-btn {
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        .copy-btn:hover {
+            transform: scale(1.05);
+        }
+        /* Mencegah seleksi teks lain */
+        .no-select {
+            user-select: none;
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+        }
+    </style>
+</head>
+<body class="no-select">
+<div class="stars"></div>
+
+<div id="page1" class="min-h-screen flex flex-col items-center justify-center px-4 text-center transition-all duration-500">
+    <h1 class="text-[clamp(1.8rem,5vw,3rem)] font-extrabold mb-4 animate-pulse">
+        HALO KAK 👋
+    </h1>
+    <h2 class="text-[clamp(1.2rem,4vw,2rem)] font-bold text-cyan-300 mb-8">
+        SELAMAT DATANG DI WEBSITE <br>
+        <span class="text-yellow-400">👑 JPM KING SUHAI 👑</span>
+    </h2>
+
+    <p class="text-lg mb-8 text-gray-200">
+        UNTUK MELIHAT LIST JPM DAN HARGA NYA BISA DI KLIK YA KAK 🙏
+    </p>
+
+    <button onclick="showPage2()" class="bg-gradient-to-r from-pink-500 to-purple-600 px-8 py-4 rounded-full text-xl font-bold glow hover:scale-105 transition-all">
+        👇 LIHAT DAFTAR HARGA 👇
+    </button>
+</div>
+
+<div id="page2" class="min-h-screen px-4 py-10 hidden">
+    <div class="max-w-md mx-auto bg-white/10 backdrop-blur-lg rounded-3xl p-6 shadow-2xl border border-white/20">
+        
+        <h2 class="text-2xl font-bold text-center mb-6">📋 DAFTAR HARGA:</h2>
+
+        <div class="grid grid-cols-2 gap-3 mb-8 text-sm">
+            <div class="bg-white/20 p-2 rounded-lg text-center">▫️ 4K = 50 Member</div>
+            <div class="bg-white/20 p-2 rounded-lg text-center">▫️ 5K = 60 Member</div>
+            <div class="bg-white/20 p-2 rounded-lg text-center">▫️ 7K = 70 Member</div>
+            <div class="bg-white/20 p-2 rounded-lg text-center">▫️ 8K = 80 Member</div>
+            <div class="bg-white/20 p-2 rounded-lg text-center">▫️ 9K = 90 Member</div>
+            <div class="bg-white/20 p-2 rounded-lg text-center">▫️ 10K = 100 Member</div>
+            <div class="bg-white/20 p-2 rounded-lg text-center">▫️ 15K = 150 Member</div>
+            <div class="bg-white/20 p-2 rounded-lg text-center">▫️ 20K = 200 Member</div>
+            <div class="bg-white/20 p-2 rounded-lg text-center">▫️ 25K = 250 Member</div>
+            <div class="bg-white/20 p-2 rounded-lg text-center">▫️ 30K = 300 Member</div>
+            <div class="bg-white/20 p-2 rounded-lg text-center">▫️ 35K = 350 Member</div>
+            <div class="bg-white/20 p-2 rounded-lg text-center">▫️ 40K = 400 Member</div>
+            <div class="bg-white/20 p-2 rounded-lg text-center">▫️ 45K = 450 Member</div>
+            <div class="bg-yellow-500/50 p-2 rounded-lg text-center font-bold">▫️ 50K = 513 Member ⭐</div>
+            <div class="bg-red-500/50 p-2 rounded-lg text-center font-bold col-span-2">▫️ 100K = FULL MEMBER 💯</div>
+        </div>
+
+        <div class="mb-8">
+            <h3 class="text-xl font-bold mb-3">🌟 KEUNTUNGAN BELI DI SINI:</h3>
+            <ul class="space-y-2 text-left">
+                <li>✅ Proses cepat & aman</li>
+                <li>✅ Respon super cepat</li>
+                <li>✅ Tanpa antri, langsung gas!</li>
+                <li>✅ Bonus member pasti ada 🎁</li>
+                <li>🔥 Member pasti aktif dan indo cuy</li>
+            </ul>
+        </div>
+
+        <a href="https://wa.me/6287864484313?text=Halo%20kak%20saya%20mau%20order" target="_blank" class="block w-full bg-green-500 hover:bg-green-600 text-center py-4 rounded-xl text-xl font-bold mb-6 shadow-lg">
+            🛒 KLIK DISINI UNTUK ORDER
+        </a>
+
+        <div class="bg-black/30 p-4 rounded-2xl border border-yellow-500/50">
+            <h3 class="text-xl font-bold mb-4 text-center">💸 CARA PEMBAYARAN</h3>
+
+            <p class="text-center text-sm mb-4">(Tekan nomor untuk menyalin)</p>
+
+            <div class="mb-4">
+                <p class="font-bold text-cyan-300">🟪 DANA:</p>
+                <p class="text-xl font-bold copy-btn bg-white/10 p-2 rounded text-center" onclick="copyText('087864484313', this)">087864484313</p>
+            </div>
+
+            <div class="mb-4">
+                <p class="font-bold text-green-300">🟢 GOPAY:</p>
+                <p class="text-xl font-bold copy-btn bg-white/10 p-2 rounded text-center" onclick="copyText('087864484313', this)">087864484313</p>
+            </div>
+            
+            <div class="mt-4">
+                <p class="font-bold text-purple-300">📱 QRIS:</p>
+                <p class="text-md bg-white/10 p-2 rounded text-center">Chat admin ya</p>
+            </div>
+        </div>
+
+        <button onclick="showPage1()" class="mt-6 w-full bg-gray-600 hover:bg-gray-700 py-3 rounded-xl font-bold">
+            🔙 Kembali ke Awal
+        </button>
+    </div>
+</div>
+
+<script>
+    const page1 = document.getElementById('page1');
+    const page2 = document.getElementById('page2');
+
+    function showPage2() {
+        page1.classList.add('opacity-0', 'scale-95');
+        setTimeout(() => {
+            page1.classList.add('hidden');
+            page2.classList.remove('hidden');
+            setTimeout(() => page2.classList.remove('opacity-0'), 10);
+        }, 300);
+    }
+
+    function showPage1() {
+        page2.classList.add('hidden');
+        page1.classList.remove('hidden', 'opacity-0', 'scale-95');
+    }
+
+    function copyText(text, element) {
+        navigator.clipboard.writeText(text).then(() => {
+            const original = element.innerText;
+            element.innerText = "✅ BERHASIL DISALIN!";
+            element.classList.add('text-green-400');
+            setTimeout(() => {
+                element.innerText = original;
+                element.classList.remove('text-green-400');
+            }, 1500);
+        });
+    }
+</script>
+
+</body>
+</html>
